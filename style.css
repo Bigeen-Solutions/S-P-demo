@@ -41,7 +41,21 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; line-height: 1
 
 a { text-decoration: none; color: inherit; }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; display: block; height: auto; }
+
+/* ─── PAIN SECTION STYLES ───────────────────────────────── */
+#pain .card {
+  border: 1px solid rgba(245, 166, 35, 0.2);
+  transition: border-color var(--transition), transform var(--transition);
+}
+#pain .card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+#pain h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+}
 
 /* ─── UTILITIES ─────────────────────────────────────────── */
 .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
@@ -322,6 +336,19 @@ img { max-width: 100%; display: block; }
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
   position: relative;
   overflow: hidden;
+  padding: 0; /* Remove padding to let image flush with top */
+}
+.service-card .sc-content {
+  padding: 24px;
+}
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+.service-card:hover img {
+  transform: scale(1.05);
 }
 .service-card::before {
   content: '';
