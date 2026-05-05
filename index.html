@@ -1,524 +1,833 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SAN P Stunning Construction – Premium Metal & Glass Fabrication</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-
-  <!-- ===== NAV ===== -->
-  <nav id="navbar">
-    <div class="nav-inner">
-      <div class="nav-logo">
-        <div class="logo-mark">
-          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
-            <polygon points="20,2 38,38 2,38" fill="#F5A623" opacity="0.15"/>
-            <polygon points="20,6 35,36 5,36" fill="none" stroke="#F5A623" stroke-width="1.5"/>
-            <circle cx="20" cy="22" r="7" fill="#1A1A1A" stroke="#F5A623" stroke-width="1.5"/>
-            <path d="M17 22 L20 19 L23 22" stroke="#F5A623" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      SAN P Stunning Construction – Premium Metal & Glass Fabrication
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAV ===== -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <div class="nav-logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+              <polygon points="20,2 38,38 2,38" fill="#F5A623" opacity="0.15" />
+              <polygon
+                points="20,6 35,36 5,36"
+                fill="none"
+                stroke="#F5A623"
+                stroke-width="1.5"
+              />
+              <circle
+                cx="20"
+                cy="22"
+                r="7"
+                fill="#1A1A1A"
+                stroke="#F5A623"
+                stroke-width="1.5"
+              />
+              <path
+                d="M17 22 L20 19 L23 22"
+                stroke="#F5A623"
+                stroke-width="1.2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-main">SAN P</span>
+            <span class="logo-sub">Stunning Construction</span>
+          </div>
         </div>
-        <div class="logo-text">
-          <span class="logo-main">SAN P</span>
-          <span class="logo-sub">Stunning Construction</span>
-        </div>
+        <ul class="nav-links">
+          <li><a href="#services">Your Solutions</a></li>
+          <li><a href="#why">Your Benefits</a></li>
+          <li><a href="#scale">Your Growth</a></li>
+          <li><a href="#gallery">Your Proof</a></li>
+          <li><a href="#contact" class="nav-cta">Get Your Quote</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <ul class="nav-links">
-        <li><a href="#services">Your Solutions</a></li>
-        <li><a href="#why">Your Benefits</a></li>
-        <li><a href="#scale">Your Growth</a></li>
-        <li><a href="#gallery">Your Proof</a></li>
-        <li><a href="#contact" class="nav-cta">Get Your Quote</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="mobile-menu" id="mobile-menu">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#scale">Scale Up</a>
+        <a href="#gallery">Portfolio</a>
+        <a href="#contact">Get a Quote</a>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <div id="hero-wrapper">
+      <!-- Real estate / premium construction background image -->
+      <div class="hero-bg-image"></div>
+      <!-- Dark overlay for text legibility -->
+      <div class="hero-overlay"></div>
+
+      <section id="hero">
+        <div class="hero-content">
+          <div class="hero-badge animate-in delay-0">
+            Premium Construction &amp; Fabrication
+          </div>
+          <h1 class="animate-in delay-1">
+            Get the Precision<br />
+            <span class="gold-text">You Deserve.</span>
+          </h1>
+          <p class="hero-sub animate-in delay-2">
+            Stop settling for "good enough." You deserve stainless steel and
+            glass installations that reflect your standards. SAN P Stunning
+            Construction delivers the reliability you've been looking for.
+          </p>
+          <div class="hero-actions animate-in delay-3">
+            <a href="#contact" class="btn-primary">Start Your Project Today</a>
+            <a href="#services" class="btn-ghost btn-ghost--light"
+              >See Your Solutions</a
+            >
+          </div>
+          <div class="hero-stats animate-in delay-4">
+            <div class="stat">
+              <span class="stat-num" data-target="500">0</span
+              ><span class="stat-unit">+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-target="10">0</span
+              ><span class="stat-unit">+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-target="100">0</span
+              ><span class="stat-unit">%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual animate-in delay-2">
+          <img
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+            alt="Premium Construction"
+            style="
+              width: 100%;
+              border-radius: 12px;
+              box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            "
+          />
+          <div class="hero-card hc-1">
+            <div class="hc-icon">&#9651;</div>
+            <span>Your Handrails</span>
+          </div>
+          <div class="hero-card hc-2">
+            <div class="hc-icon">&#9633;</div>
+            <span>Your Glass Rails</span>
+          </div>
+          <div class="hero-card hc-3">
+            <div class="hc-icon">&#9670;</div>
+            <span>Your Custom Gates</span>
+          </div>
+          <div class="hero-float-badge">
+            <div class="hfb-dot"></div>
+            <span>Nationwide Delivery for You</span>
+          </div>
+        </div>
+        <div class="hero-scroll-hint">
+          <div class="scroll-line"></div>
+          <span>Discover More</span>
+        </div>
+      </section>
     </div>
-    <div class="mobile-menu" id="mobile-menu">
-      <a href="#services">Services</a>
-      <a href="#why">Why Us</a>
-      <a href="#scale">Scale Up</a>
-      <a href="#gallery">Portfolio</a>
-      <a href="#contact">Get a Quote</a>
-    </div>
-  </nav>
 
-  <!-- ===== HERO ===== -->
-  <div id="hero-wrapper">
-    <!-- Real estate / premium construction background image -->
-    <div class="hero-bg-image"></div>
-    <!-- Dark overlay for text legibility -->
-    <div class="hero-overlay"></div>
-
-    <section id="hero">
-      <div class="hero-content">
-        <div class="hero-badge animate-in delay-0">Premium Construction &amp; Fabrication</div>
-        <h1 class="animate-in delay-1">
-          Get the Precision<br/>
-          <span class="gold-text">You Deserve.</span>
-        </h1>
-        <p class="hero-sub animate-in delay-2">
-          Stop settling for "good enough." You deserve stainless steel and glass installations that reflect your standards. SAN P Stunning Construction delivers the reliability you've been looking for.
-        </p>
-        <div class="hero-actions animate-in delay-3">
-          <a href="#contact" class="btn-primary">Start Your Project Today</a>
-          <a href="#services" class="btn-ghost btn-ghost--light">See Your Solutions</a>
+    <!-- ===== PAIN SECTION ===== -->
+    <section id="pain" style="background: #dbdbdb; border-top: 1px solid #333">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">The Problem</span>
+          <h2 class="gold-text">Tired of Delayed Projects?</h2>
+          <p>
+            In the construction world, poor communication and subpar finishes
+            cost you more than just money—they cost you peace of mind.
+          </p>
         </div>
-        <div class="hero-stats animate-in delay-4">
-          <div class="stat">
-            <span class="stat-num" data-target="500">0</span><span class="stat-unit">+</span>
-            <span class="stat-label">Projects Completed</span>
+        <div
+          class="problem-grid"
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+          "
+        >
+          <div
+            class="card"
+            style="padding: 30px; background: #1a1a1a; border-radius: 8px"
+          >
+            <h3 style="color: #f5a623; margin-bottom: 15px">
+              Unreliable Timelines
+            </h3>
+            <p>
+              You shouldn't have to chase contractors. We know your project
+              schedule is non-negotiable.
+            </p>
           </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-num" data-target="10">0</span><span class="stat-unit">+</span>
-            <span class="stat-label">Years Experience</span>
+          <div
+            class="card"
+            style="padding: 30px; background: #1a1a1a; border-radius: 8px"
+          >
+            <h3 style="color: #f5a623; margin-bottom: 15px">Subpar Finishes</h3>
+            <p>
+              Rough welds and shaky glass aren't just ugly—they're dangerous.
+              You deserve perfection.
+            </p>
           </div>
-          <div class="stat-divider"></div>
-          <div class="stat">
-            <span class="stat-num" data-target="100">0</span><span class="stat-unit">%</span>
-            <span class="stat-label">Client Satisfaction</span>
+          <div
+            class="card"
+            style="padding: 30px; background: #1a1a1a; border-radius: 8px"
+          >
+            <h3 style="color: #f5a623; margin-bottom: 15px">Opaque Pricing</h3>
+            <p>
+              Hidden costs ruin your budget. You deserve a transparent quote
+              that stays true to the end.
+            </p>
           </div>
         </div>
-      </div>
-      <div class="hero-visual animate-in delay-2">
-        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="Premium Construction" style="width: 100%; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.4);">
-        <div class="hero-card hc-1">
-          <div class="hc-icon">&#9651;</div>
-          <span>Your Handrails</span>
-        </div>
-        <div class="hero-card hc-2">
-          <div class="hc-icon">&#9633;</div>
-          <span>Your Glass Rails</span>
-        </div>
-        <div class="hero-card hc-3">
-          <div class="hc-icon">&#9670;</div>
-          <span>Your Custom Gates</span>
-        </div>
-        <div class="hero-float-badge">
-          <div class="hfb-dot"></div>
-          <span>Nationwide Delivery for You</span>
-        </div>
-      </div>
-      <div class="hero-scroll-hint">
-        <div class="scroll-line"></div>
-        <span>Discover More</span>
       </div>
     </section>
-  </div>
 
-  <!-- ===== PAIN SECTION ===== -->
-  <section id="pain" style="background: #dbdbdb; border-top: 1px solid #333;">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">The Problem</span>
-        <h2 class="gold-text">Tired of Delayed Projects?</h2>
-        <p>In the construction world, poor communication and subpar finishes cost you more than just money—they cost you peace of mind.</p>
-      </div>
-      <div class="problem-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
-        <div class="card" style="padding: 30px; background: #1a1a1a; border-radius: 8px;">
-          <h3 style="color: #F5A623; margin-bottom: 15px;">Unreliable Timelines</h3>
-          <p>You shouldn't have to chase contractors. We know your project schedule is non-negotiable.</p>
+    <!-- ===== SERVICES ===== -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Your Solutions</span>
+          <h2>Everything Your Project Needs</h2>
+          <p>
+            Get the precision-engineered installations that bring your vision to
+            life, without the typical contractor headaches.
+          </p>
         </div>
-        <div class="card" style="padding: 30px; background: #1a1a1a; border-radius: 8px;">
-          <h3 style="color: #F5A623; margin-bottom: 15px;">Subpar Finishes</h3>
-          <p>Rough welds and shaky glass aren't just ugly—they're dangerous. You deserve perfection.</p>
-        </div>
-        <div class="card" style="padding: 30px; background: #1a1a1a; border-radius: 8px;">
-          <h3 style="color: #F5A623; margin-bottom: 15px;">Opaque Pricing</h3>
-          <p>Hidden costs ruin your budget. You deserve a transparent quote that stays true to the end.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== SERVICES ===== -->
-  <section id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Your Solutions</span>
-        <h2>Everything Your Project Needs</h2>
-        <p>Get the precision-engineered installations that bring your vision to life, without the typical contractor headaches.</p>
-      </div>
-      <div class="services-grid">
-
-        <div class="service-card" data-service="handrails">
-          <img src="https://images.unsplash.com/photo-1519038118759-5758caa2bccc?w=400&q=80" alt="Stainless Handrails">
-          <div class="sc-content">
-            <h3>Your Stainless Handrails</h3>
-            <p>Get precision-welded, polished stainless steel handrails that elevate your staircases and balconies.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card" data-service="glass">
-          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80" alt="Glass Rails">
-          <div class="sc-content">
-            <h3>Your Glass Railings</h3>
-            <p>Enjoy unobstructed views with toughened glass balcony railings—elegant, safe, and modern.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card" data-service="shower">
-          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80" alt="Shower Cubicles" style="width:100%; height:200px; object-fit:cover;">
-          <div class="sc-content">
-            <h3>Your Modern Shower</h3>
-            <p>Get custom-fitted frameless and framed shower enclosures using premium tempered glass for your bathroom.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card" data-service="doors">
-          <img src="https://images.unsplash.com/photo-1506377295352-e3154d43ea9e?w=400&q=80" alt="Swing Doors" style="width:100%; height:200px; object-fit:cover;">
-          <div class="sc-content">
-            <h3>Your Premium Doors</h3>
-            <p>Get architectural swing doors in steel, aluminium, and glass that make a statement for your property.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card" data-service="partition">
-          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&q=80" alt="Office Partitioning" style="width:100%; height:200px; object-fit:cover;">
-          <div class="sc-content">
-            <h3>Your Professional Workspace</h3>
-            <p>Transform your office with modular glass and aluminium partitions designed for your team's success.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card" data-service="pergola">
-          <img src="https://images.unsplash.com/photo-1613545325278-f24b0cae1224?w=400&q=80" alt="Pergola" style="width:100%; height:200px; object-fit:cover;">
-          <div class="sc-content">
-            <h3>Your Perfect Outdoor Space</h3>
-            <p>Get stylish pergolas and car ports that protect your assets and enhance your property's value.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card" data-service="laser">
-          <img src="https://images.unsplash.com/photo-1558442086-8ea19a79cd4d?w=400&q=80" alt="Laser Cut Gates" style="width:100%; height:200px; object-fit:cover;">
-          <div class="sc-content">
-            <h3>Your Signature Gates</h3>
-            <p>Get intricately designed CNC laser-cut gates and fences that provide security and beauty for you.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card" data-service="tanks">
-          <img src="https://images.unsplash.com/photo-1534073828943-f801091bb18c?w=400&q=80" alt="Over-Head Tanks" style="width:100%; height:200px; object-fit:cover;">
-          <div class="sc-content">
-            <h3>Your Reliable Infrastructure</h3>
-            <p>Get structural steel overhead tank platforms engineered for safety and durability for your needs.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-        </div>
-
-        <div class="service-card service-card--wide" data-service="aluminium">
-          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&q=80" alt="Aluminium Windows" style="width:300px; height:auto; object-fit:cover;">
-          <div class="sc-content sc-wide-text">
-            <h3>Your Premium Windows &amp; Doors</h3>
-            <p>Complete aluminium profile windows and doors—casement, sliding, louvre—installed precisely for you.</p>
-            <a href="#contact" class="sc-link">Get Your Quote →</a>
-          </div>
-          <div class="sc-wide-badge">Your Popular Choice</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== WHY US ===== -->
-  <section id="why">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Your Benefits</span>
-        <h2>Your Quality Guaranteed</h2>
-        <p>You don't just get an installation—you get a partner dedicated to your project's success.</p>
-      </div>
-      <div class="why-grid">
-        <div class="why-card wc-reveal">
-          <div class="wc-num">01</div>
-          <h3>Expert Professionals</h3>
-          <p>Our team comprises certified welders, glaziers, and structural fabricators with field-tested experience across hundreds of projects.</p>
-        </div>
-        <div class="why-card wc-reveal">
-          <div class="wc-num">02</div>
-          <h3>Quality Materials</h3>
-          <p>We source only premium-grade stainless steel, toughened glass, and marine-grade aluminium profiles — built to outlast the structure itself.</p>
-        </div>
-        <div class="why-card wc-reveal">
-          <div class="wc-num">03</div>
-          <h3>On-Time Delivery</h3>
-          <p>We respect your schedule. Our project management process ensures every job is delivered on time, without cutting corners.</p>
-        </div>
-        <div class="why-card wc-reveal">
-          <div class="wc-num">04</div>
-          <h3>End-to-End Service</h3>
-          <p>From site measurement and design to fabrication and installation — we handle the full pipeline so you don't have to coordinate multiple vendors.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== SCALE (Digital Transformation CTA) ===== -->
-  <section id="scale">
-    <div class="scale-inner">
-      <div class="scale-left">
-        <span class="section-tag light">Growth Opportunity</span>
-        <h2>Ready to Scale Beyond Word-of-Mouth?</h2>
-        <p>SAN P delivers outstanding craftsmanship — but in today's market, quality alone isn't enough to guarantee consistent growth. Companies that digitize their operations win more clients, close faster, and retain customers longer.</p>
-        <ul class="scale-list">
-          <li><span class="sl-dot"></span>Online quoting &amp; booking to capture leads 24/7</li>
-          <li><span class="sl-dot"></span>Client portals that build trust &amp; reduce phone calls</li>
-          <li><span class="sl-dot"></span>Digital project tracking for repeat business</li>
-          <li><span class="sl-dot"></span>Data-driven pricing that protects your margins</li>
-          <li><span class="sl-dot"></span>Automated follow-ups that convert enquiries to orders</li>
-        </ul>
-        <div class="scale-note">
-          <strong>Powered by Bigeen Solutions</strong> — enterprise-grade digital strategy for growing construction businesses.
-        </div>
-      </div>
-      <div class="scale-right">
-        <div class="scale-mockup">
-          <div class="sm-bar">
-            <span class="sm-dot red"></span><span class="sm-dot amber"></span><span class="sm-dot green"></span>
-            <span class="sm-url">sanpstunning.com/quote</span>
-          </div>
-          <div class="sm-body">
-            <div class="sm-row">
-              <div class="sm-label">Project Type</div>
-              <div class="sm-value">Balcony Glass Rails</div>
-            </div>
-            <div class="sm-row">
-              <div class="sm-label">Client</div>
-              <div class="sm-value">Mrs. Adaeze Okafor</div>
-            </div>
-            <div class="sm-row">
-              <div class="sm-label">Quote Status</div>
-              <div class="sm-value status-badge">Sent ✓</div>
-            </div>
-            <div class="sm-row">
-              <div class="sm-label">Follow-up</div>
-              <div class="sm-value status-auto">Auto-scheduled</div>
-            </div>
-            <div class="sm-row">
-              <div class="sm-label">Deposit</div>
-              <div class="sm-value status-paid">Received ✓</div>
-            </div>
-            <div class="sm-progress">
-              <div class="smp-label">Project Pipeline</div>
-              <div class="smp-bar"><div class="smp-fill" style="width:68%"></div></div>
-              <div class="smp-pct">68% capacity utilized</div>
+        <div class="services-grid">
+          <div class="service-card" data-service="handrails">
+            <img
+              src="https://images.unsplash.com/photo-1519038118759-5758caa2bccc?w=400&q=80"
+              alt="Stainless Handrails"
+            />
+            <div class="sc-content">
+              <h3>Your Stainless Handrails</h3>
+              <p>
+                Get precision-welded, polished stainless steel handrails that
+                elevate your staircases and balconies.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ===== GALLERY / PORTFOLIO ===== -->
-  <section id="gallery">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Our Work</span>
-        <h2>Portfolio Highlights</h2>
-        <p>Every project is a signature. Browse a selection of our completed installations.</p>
-      </div>
-      <div class="gallery-filter">
-        <button class="gf-btn active" data-filter="all">All</button>
-        <button class="gf-btn" data-filter="handrails">Handrails</button>
-        <button class="gf-btn" data-filter="glass">Glass</button>
-        <button class="gf-btn" data-filter="aluminium">Aluminium</button>
-        <button class="gf-btn" data-filter="gates">Gates</button>
-      </div>
-      <div class="gallery-grid" id="gallery-grid">
-        <div class="gallery-item" data-cat="handrails"><div class="gi-inner"><img src="https://images.unsplash.com/photo-1519038118759-5758caa2bccc?w=400&q=80" alt="Project 1" style="width:100%; height:100%; object-fit:cover;"><div class="gi-overlay"><span>Your Stainless Staircase</span></div></div></div>
-        <div class="gallery-item" data-cat="glass"><div class="gi-inner"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&q=80" alt="Project 2" style="width:100%; height:100%; object-fit:cover;"><div class="gi-overlay"><span>Your Frameless Balcony</span></div></div></div>
-        <div class="gallery-item" data-cat="gates"><div class="gi-inner"><img src="https://images.unsplash.com/photo-1558442086-8ea19a79cd4d?w=400&q=80" alt="Project 3" style="width:100%; height:100%; object-fit:cover;"><div class="gi-overlay"><span>Your Custom Gate</span></div></div></div>
-        <div class="gallery-item" data-cat="aluminium"><div class="gi-inner"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&q=80" alt="Project 4" style="width:100%; height:100%; object-fit:cover;"><div class="gi-overlay"><span>Your Premium Windows</span></div></div></div>
-        <div class="gallery-item" data-cat="glass"><div class="gi-inner"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80" alt="Project 5" style="width:100%; height:100%; object-fit:cover;"><div class="gi-overlay"><span>Your Modern Shower</span></div></div></div>
-        <div class="gallery-item" data-cat="handrails"><div class="gi-inner"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&q=80" alt="Project 6" style="width:100%; height:100%; object-fit:cover;"><div class="gi-overlay"><span>Your Corporate System</span></div></div></div>
-      </div>
-    </div>
-  </section>
+          <div class="service-card" data-service="glass">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80"
+              alt="Glass Rails"
+            />
+            <div class="sc-content">
+              <h3>Your Glass Railings</h3>
+              <p>
+                Enjoy unobstructed views with toughened glass balcony
+                railings—elegant, safe, and modern.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+          </div>
 
-  <!-- ===== TESTIMONIALS ===== -->
-  <section id="testimonials">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Client Words</span>
-        <h2>What Our Clients Say</h2>
-      </div>
-      <div class="testimonials-track" id="testimonials-track">
-        <div class="testimonial-card active">
-          <div class="tc-stars">★★★★★</div>
-          <p>"SAN P transformed our building's entrance with a stunning laser-cut gate and stainless rails. The finish was immaculate and delivery was right on schedule."</p>
-          <div class="tc-author"><div class="tc-avatar">AO</div><div><strong>Adeyemi Okunola</strong><span>Estate Developer, Abuja</span></div></div>
-        </div>
-        <div class="testimonial-card">
-          <div class="tc-stars">★★★★★</div>
-          <p>"We needed office partitioning done fast for a new branch opening. SAN P mobilised within days and delivered a flawless glass partition system. Very professional."</p>
-          <div class="tc-author"><div class="tc-avatar">NN</div><div><strong>Ngozi Nwosu</strong><span>Branch Manager, Lagos</span></div></div>
-        </div>
-        <div class="testimonial-card">
-          <div class="tc-stars">★★★★★</div>
-          <p>"Our balcony glass rails are the talk of the neighbourhood. Quality work, fair pricing, and the team cleaned up after themselves. Will definitely use again."</p>
-          <div class="tc-author"><div class="tc-avatar">EI</div><div><strong>Emeka Ibekwe</strong><span>Homeowner, Port Harcourt</span></div></div>
-        </div>
-      </div>
-      <div class="t-controls">
-        <button class="tc-btn" id="t-prev" aria-label="Previous">&#8592;</button>
-        <div class="t-dots" id="t-dots"></div>
-        <button class="tc-btn" id="t-next" aria-label="Next">&#8594;</button>
-      </div>
-    </div>
-  </section>
+          <div class="service-card" data-service="shower">
+            <img
+              src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80"
+              alt="Shower Cubicles"
+              style="width: 100%; height: 200px; object-fit: cover"
+            />
+            <div class="sc-content">
+              <h3>Your Modern Shower</h3>
+              <p>
+                Get custom-fitted frameless and framed shower enclosures using
+                premium tempered glass for your bathroom.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+          </div>
 
-  <!-- ===== CONTACT ===== -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Let's Talk</span>
-        <h2>Request a Free Quote</h2>
-        <p>Describe your project and one of our experts will reach out within 24 hours with a tailored proposal.</p>
+          <div class="service-card" data-service="doors">
+            <img
+              src="https://images.unsplash.com/photo-1506377295352-e3154d43ea9e?w=400&q=80"
+              alt="Swing Doors"
+              style="width: 100%; height: 200px; object-fit: cover"
+            />
+            <div class="sc-content">
+              <h3>Your Premium Doors</h3>
+              <p>
+                Get architectural swing doors in steel, aluminium, and glass
+                that make a statement for your property.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+          </div>
+
+          <div class="service-card" data-service="partition">
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&q=80"
+              alt="Office Partitioning"
+              style="width: 100%; height: 200px; object-fit: cover"
+            />
+            <div class="sc-content">
+              <h3>Your Professional Workspace</h3>
+              <p>
+                Transform your office with modular glass and aluminium
+                partitions designed for your team's success.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+          </div>
+
+          <div class="service-card" data-service="pergola">
+            <img
+              src="https://images.unsplash.com/photo-1613545325278-f24b0cae1224?w=400&q=80"
+              alt="Pergola"
+              style="width: 100%; height: 200px; object-fit: cover"
+            />
+            <div class="sc-content">
+              <h3>Your Perfect Outdoor Space</h3>
+              <p>
+                Get stylish pergolas and car ports that protect your assets and
+                enhance your property's value.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+          </div>
+
+          <div class="service-card" data-service="laser">
+            <img
+              src="https://images.unsplash.com/photo-1558442086-8ea19a79cd4d?w=400&q=80"
+              alt="Laser Cut Gates"
+              style="width: 100%; height: 200px; object-fit: cover"
+            />
+            <div class="sc-content">
+              <h3>Your Signature Gates</h3>
+              <p>
+                Get intricately designed CNC laser-cut gates and fences that
+                provide security and beauty for you.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+          </div>
+
+          <div class="service-card" data-service="tanks">
+            <img
+              src="https://images.unsplash.com/photo-1534073828943-f801091bb18c?w=400&q=80"
+              alt="Over-Head Tanks"
+              style="width: 100%; height: 200px; object-fit: cover"
+            />
+            <div class="sc-content">
+              <h3>Your Reliable Infrastructure</h3>
+              <p>
+                Get structural steel overhead tank platforms engineered for
+                safety and durability for your needs.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+          </div>
+
+          <div class="service-card service-card--wide" data-service="aluminium">
+            <img
+              src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&q=80"
+              alt="Aluminium Windows"
+              style="width: 300px; height: auto; object-fit: cover"
+            />
+            <div class="sc-content sc-wide-text">
+              <h3>Your Premium Windows &amp; Doors</h3>
+              <p>
+                Complete aluminium profile windows and doors—casement, sliding,
+                louvre—installed precisely for you.
+              </p>
+              <a href="#contact" class="sc-link">Get Your Quote →</a>
+            </div>
+            <div class="sc-wide-badge">Your Popular Choice</div>
+          </div>
+        </div>
       </div>
-      <div class="contact-wrap">
-        <form id="quote-form" class="quote-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="f-name">Full Name *</label>
-              <input type="text" id="f-name" name="name" placeholder="John Adeyemi" required />
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section id="why">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Your Benefits</span>
+          <h2>Your Quality Guaranteed</h2>
+          <p>
+            You don't just get an installation—you get a partner dedicated to
+            your project's success.
+          </p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card wc-reveal">
+            <div class="wc-num">01</div>
+            <h3>Expert Professionals</h3>
+            <p>
+              Our team comprises certified welders, glaziers, and structural
+              fabricators with field-tested experience across hundreds of
+              projects.
+            </p>
+          </div>
+          <div class="why-card wc-reveal">
+            <div class="wc-num">02</div>
+            <h3>Quality Materials</h3>
+            <p>
+              We source only premium-grade stainless steel, toughened glass, and
+              marine-grade aluminium profiles — built to outlast the structure
+              itself.
+            </p>
+          </div>
+          <div class="why-card wc-reveal">
+            <div class="wc-num">03</div>
+            <h3>On-Time Delivery</h3>
+            <p>
+              We respect your schedule. Our project management process ensures
+              every job is delivered on time, without cutting corners.
+            </p>
+          </div>
+          <div class="why-card wc-reveal">
+            <div class="wc-num">04</div>
+            <h3>End-to-End Service</h3>
+            <p>
+              From site measurement and design to fabrication and installation —
+              we handle the full pipeline so you don't have to coordinate
+              multiple vendors.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SCALE (Digital Transformation CTA) ===== -->
+    <section id="scale">
+      <div class="scale-inner">
+        <div class="scale-left">
+          <span class="section-tag light">Growth Opportunity</span>
+          <h2>Ready to Scale Beyond Word-of-Mouth?</h2>
+          <p>
+            SAN P delivers outstanding craftsmanship — but in today's market,
+            quality alone isn't enough to guarantee consistent growth. Companies
+            that digitize their operations win more clients, close faster, and
+            retain customers longer.
+          </p>
+          <ul class="scale-list">
+            <li>
+              <span class="sl-dot"></span>Online quoting &amp; booking to
+              capture leads 24/7
+            </li>
+            <li>
+              <span class="sl-dot"></span>Client portals that build trust &amp;
+              reduce phone calls
+            </li>
+            <li>
+              <span class="sl-dot"></span>Digital project tracking for repeat
+              business
+            </li>
+            <li>
+              <span class="sl-dot"></span>Data-driven pricing that protects your
+              margins
+            </li>
+            <li>
+              <span class="sl-dot"></span>Automated follow-ups that convert
+              enquiries to orders
+            </li>
+          </ul>
+          <div class="scale-note">
+            <strong>Powered by Bigeen Solutions</strong> — enterprise-grade
+            digital strategy for growing businesses.
+          </div>
+        </div>
+        <div class="scale-right">
+          <div class="scale-mockup">
+            <div class="sm-bar">
+              <span class="sm-dot red"></span><span class="sm-dot amber"></span
+              ><span class="sm-dot green"></span>
+              <span class="sm-url">sanpstunning.com/quote</span>
             </div>
-            <div class="form-group">
-              <label for="f-phone">Phone Number *</label>
-              <input type="tel" id="f-phone" name="phone" placeholder="+234 800 000 0000" required />
+            <div class="sm-body">
+              <div class="sm-row">
+                <div class="sm-label">Project Type</div>
+                <div class="sm-value">Balcony Glass Rails</div>
+              </div>
+              <div class="sm-row">
+                <div class="sm-label">Client</div>
+                <div class="sm-value">Mrs. Adaeze Okafor</div>
+              </div>
+              <div class="sm-row">
+                <div class="sm-label">Quote Status</div>
+                <div class="sm-value status-badge">Sent ✓</div>
+              </div>
+              <div class="sm-row">
+                <div class="sm-label">Follow-up</div>
+                <div class="sm-value status-auto">Auto-scheduled</div>
+              </div>
+              <div class="sm-row">
+                <div class="sm-label">Deposit</div>
+                <div class="sm-value status-paid">Received ✓</div>
+              </div>
+              <div class="sm-progress">
+                <div class="smp-label">Project Pipeline</div>
+                <div class="smp-bar">
+                  <div class="smp-fill" style="width: 68%"></div>
+                </div>
+                <div class="smp-pct">68% capacity utilized</div>
+              </div>
             </div>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="f-email">Email Address</label>
-              <input type="email" id="f-email" name="email" placeholder="you@example.com" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY / PORTFOLIO ===== -->
+    <section id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Work</span>
+          <h2>Portfolio Highlights</h2>
+          <p>
+            Every project is a signature. Browse a selection of our completed
+            installations.
+          </p>
+        </div>
+        <div class="gallery-filter">
+          <button class="gf-btn active" data-filter="all">All</button>
+          <button class="gf-btn" data-filter="handrails">Handrails</button>
+          <button class="gf-btn" data-filter="glass">Glass</button>
+          <button class="gf-btn" data-filter="aluminium">Aluminium</button>
+          <button class="gf-btn" data-filter="gates">Gates</button>
+        </div>
+        <div class="gallery-grid" id="gallery-grid">
+          <div class="gallery-item" data-cat="handrails">
+            <div class="gi-inner">
+              <img
+                src="https://images.unsplash.com/photo-1519038118759-5758caa2bccc?w=400&q=80"
+                alt="Project 1"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="gi-overlay">
+                <span>Your Stainless Staircase</span>
+              </div>
             </div>
-            <div class="form-group">
-              <label for="f-service">Service Required *</label>
-              <select id="f-service" name="service" required>
-                <option value="">— Select a service —</option>
-                <option>Stainless Handrails</option>
-                <option>Balcony Glass Rails</option>
-                <option>Shower Cubicles</option>
-                <option>Swing Doors</option>
-                <option>Office Partitioning</option>
-                <option>Pergola / Carport</option>
-                <option>Laser Cut Rails &amp; Gates</option>
-                <option>Over-Head Tanks</option>
-                <option>Aluminium Windows &amp; Doors</option>
-                <option>Multiple Services</option>
-              </select>
+          </div>
+          <div class="gallery-item" data-cat="glass">
+            <div class="gi-inner">
+              <img
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&q=80"
+                alt="Project 2"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="gi-overlay"><span>Your Frameless Balcony</span></div>
             </div>
           </div>
-          <div class="form-group">
-            <label for="f-location">Project Location *</label>
-            <input type="text" id="f-location" name="location" placeholder="e.g. Maitama, Abuja" required />
+          <div class="gallery-item" data-cat="gates">
+            <div class="gi-inner">
+              <img
+                src="https://images.unsplash.com/photo-1558442086-8ea19a79cd4d?w=400&q=80"
+                alt="Project 3"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="gi-overlay"><span>Your Custom Gate</span></div>
+            </div>
           </div>
-          <div class="form-group">
-            <label for="f-message">Project Details</label>
-            <textarea id="f-message" name="message" rows="4" placeholder="Briefly describe the scope — dimensions, materials preference, timeline, etc."></textarea>
+          <div class="gallery-item" data-cat="aluminium">
+            <div class="gi-inner">
+              <img
+                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&q=80"
+                alt="Project 4"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="gi-overlay"><span>Your Premium Windows</span></div>
+            </div>
           </div>
-          <button type="submit" class="btn-primary btn-full" id="submit-btn">
-            <span id="btn-label">Send My Quote Request</span>
+          <div class="gallery-item" data-cat="glass">
+            <div class="gi-inner">
+              <img
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=80"
+                alt="Project 5"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="gi-overlay"><span>Your Modern Shower</span></div>
+            </div>
+          </div>
+          <div class="gallery-item" data-cat="handrails">
+            <div class="gi-inner">
+              <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&q=80"
+                alt="Project 6"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+              <div class="gi-overlay"><span>Your Corporate System</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Client Words</span>
+          <h2>What Our Clients Say</h2>
+        </div>
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-card active">
+            <div class="tc-stars">★★★★★</div>
+            <p>
+              "SAN P transformed our building's entrance with a stunning
+              laser-cut gate and stainless rails. The finish was immaculate and
+              delivery was right on schedule."
+            </p>
+            <div class="tc-author">
+              <div class="tc-avatar">AO</div>
+              <div>
+                <strong>Adeyemi Okunola</strong
+                ><span>Estate Developer, Abuja</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-stars">★★★★★</div>
+            <p>
+              "We needed office partitioning done fast for a new branch opening.
+              SAN P mobilised within days and delivered a flawless glass
+              partition system. Very professional."
+            </p>
+            <div class="tc-author">
+              <div class="tc-avatar">NN</div>
+              <div>
+                <strong>Ngozi Nwosu</strong><span>Branch Manager, Lagos</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-stars">★★★★★</div>
+            <p>
+              "Our balcony glass rails are the talk of the neighbourhood.
+              Quality work, fair pricing, and the team cleaned up after
+              themselves. Will definitely use again."
+            </p>
+            <div class="tc-author">
+              <div class="tc-avatar">EI</div>
+              <div>
+                <strong>Emeka Ibekwe</strong
+                ><span>Homeowner, Port Harcourt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="t-controls">
+          <button class="tc-btn" id="t-prev" aria-label="Previous">
+            &#8592;
           </button>
-          <div id="form-success" class="form-success" style="display:none;">
-            <div class="fs-icon">✓</div>
-            <p>Thank you! We'll get back to you within 24 hours.</p>
-          </div>
-        </form>
-        <div class="contact-info">
-          <div class="ci-card">
-            <h3>Contact Directly</h3>
-            <div class="ci-item">
-              <div class="ci-ico">&#9742;</div>
-              <div>
-                <span class="ci-label">Phone / WhatsApp</span>
-                <a href="tel:+2340000000000" class="ci-val">+234 000 000 0000</a>
-              </div>
-            </div>
-            <div class="ci-item">
-              <div class="ci-ico">&#9993;</div>
-              <div>
-                <span class="ci-label">Email</span>
-                <a href="mailto:info@sanpstunning.com" class="ci-val">info@sanpstunning.com</a>
-              </div>
-            </div>
-            <div class="ci-item">
-              <div class="ci-ico">&#9679;</div>
-              <div>
-                <span class="ci-label">Base</span>
-                <span class="ci-val">Nigeria — Nationwide Service</span>
-              </div>
-            </div>
-          </div>
-          <div class="ci-card ci-scale-card">
-            <div class="csc-tag">Bigeen Solutions Partner</div>
-            <h4>Ready to Grow Faster?</h4>
-            <p>Bigeen Solutions helps construction businesses like yours digitize operations — from lead capture to client retention — so you can scale sustainably without losing the quality that built your reputation.</p>
-            <a href="#" class="btn-gold">Talk to Bigeen Solutions</a>
-          </div>
+          <div class="t-dots" id="t-dots"></div>
+          <button class="tc-btn" id="t-next" aria-label="Next">&#8594;</button>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== FOOTER ===== -->
-  <footer id="footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <div class="logo-text">
-          <span class="logo-main">SAN P</span>
-          <span class="logo-sub">Stunning Construction</span>
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Let's Talk</span>
+          <h2>Request a Free Quote</h2>
+          <p>
+            Describe your project and one of our experts will reach out within
+            24 hours with a tailored proposal.
+          </p>
         </div>
-        <p>Premium metal, glass, and structural fabrication services across Nigeria. Built with precision, delivered with pride.</p>
-      </div>
-      <div class="footer-links">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="#services">Stainless Handrails</a></li>
-          <li><a href="#services">Balcony Glass Rails</a></li>
-          <li><a href="#services">Laser Cut Gates</a></li>
-          <li><a href="#services">Aluminium Windows</a></li>
-          <li><a href="#services">Office Partitioning</a></li>
-        </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="#why">Why Choose Us</a></li>
-          <li><a href="#gallery">Portfolio</a></li>
-          <li><a href="#testimonials">Testimonials</a></li>
-          <li><a href="#contact">Get a Quote</a></li>
-        </ul>
-      </div>
-      <div class="footer-cta">
-        <h4>Start Your Project</h4>
-        <p>Ready to transform your space?</p>
-        <a href="#contact" class="btn-primary">Request Quote</a>
-        <div class="footer-powered">
-          <span>Digital presence powered by</span>
-          <strong>Bigeen Solutions</strong>
+        <div class="contact-wrap">
+          <form id="quote-form" class="quote-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Full Name *</label>
+                <input
+                  type="text"
+                  id="f-name"
+                  name="name"
+                  placeholder="John Adeyemi"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="f-phone">Phone Number *</label>
+                <input
+                  type="tel"
+                  id="f-phone"
+                  name="phone"
+                  placeholder="+234 800 000 0000"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-email">Email Address</label>
+                <input
+                  type="email"
+                  id="f-email"
+                  name="email"
+                  placeholder="you@example.com"
+                />
+              </div>
+              <div class="form-group">
+                <label for="f-service">Service Required *</label>
+                <select id="f-service" name="service" required>
+                  <option value="">— Select a service —</option>
+                  <option>Stainless Handrails</option>
+                  <option>Balcony Glass Rails</option>
+                  <option>Shower Cubicles</option>
+                  <option>Swing Doors</option>
+                  <option>Office Partitioning</option>
+                  <option>Pergola / Carport</option>
+                  <option>Laser Cut Rails &amp; Gates</option>
+                  <option>Over-Head Tanks</option>
+                  <option>Aluminium Windows &amp; Doors</option>
+                  <option>Multiple Services</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-location">Project Location *</label>
+              <input
+                type="text"
+                id="f-location"
+                name="location"
+                placeholder="e.g. Maitama, Abuja"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="f-message">Project Details</label>
+              <textarea
+                id="f-message"
+                name="message"
+                rows="4"
+                placeholder="Briefly describe the scope — dimensions, materials preference, timeline, etc."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submit-btn">
+              <span id="btn-label">Send My Quote Request</span>
+            </button>
+            <div id="form-success" class="form-success" style="display: none">
+              <div class="fs-icon">✓</div>
+              <p>Thank you! We'll get back to you within 24 hours.</p>
+            </div>
+          </form>
+          <div class="contact-info">
+            <div class="ci-card">
+              <h3>Contact Directly</h3>
+              <div class="ci-item">
+                <div class="ci-ico">&#9742;</div>
+                <div>
+                  <span class="ci-label">Phone / WhatsApp</span>
+                  <a href="tel:+2340000000000" class="ci-val"
+                    >+234 000 000 0000</a
+                  >
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-ico">&#9993;</div>
+                <div>
+                  <span class="ci-label">Email</span>
+                  <a href="mailto:info@sanpstunning.com" class="ci-val"
+                    >info@sanpstunning.com</a
+                  >
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-ico">&#9679;</div>
+                <div>
+                  <span class="ci-label">Base</span>
+                  <span class="ci-val">Nigeria — Nationwide Service</span>
+                </div>
+              </div>
+            </div>
+            <div class="ci-card ci-scale-card">
+              <div class="csc-tag">Bigeen Solutions Partner</div>
+              <h4>Ready to Grow Faster?</h4>
+              <p>
+                Bigeen Solutions helps construction businesses like yours
+                digitize operations — from lead capture to client retention — so
+                you can scale sustainably without losing the quality that built
+                your reputation.
+              </p>
+              <a
+                href="https://www.bigeensolutions.com/#contact"
+                class="btn-gold"
+                >Talk to Bigeen Solutions</a
+              >
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2025 SAN P Stunning Construction. All rights reserved.</span>
-      <span>Crafted with precision.</span>
-    </div>
-  </footer>
+    </section>
 
-  <script src="main.js"></script>
-</body>
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo-text">
+            <span class="logo-main">SAN P</span>
+            <span class="logo-sub">Stunning Construction</span>
+          </div>
+          <p>
+            Premium metal, glass, and structural fabrication services across
+            Nigeria. Built with precision, delivered with pride.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Stainless Handrails</a></li>
+            <li><a href="#services">Balcony Glass Rails</a></li>
+            <li><a href="#services">Laser Cut Gates</a></li>
+            <li><a href="#services">Aluminium Windows</a></li>
+            <li><a href="#services">Office Partitioning</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#why">Why Choose Us</a></li>
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div class="footer-cta">
+          <h4>Start Your Project</h4>
+          <p>Ready to transform your space?</p>
+          <a href="#contact" class="btn-primary">Request Quote</a>
+          <div class="footer-powered">
+            <span>Digital presence powered by</span>
+            <strong>Bigeen Solutions</strong>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SAN P Stunning Construction. All rights reserved.</span>
+        <span>Crafted with precision.</span>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
 </html>
